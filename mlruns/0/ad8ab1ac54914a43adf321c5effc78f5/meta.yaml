@@ -1,0 +1,14 @@
+artifact_uri: file:///e:/MLFLOW%20STARTER/mlruns/0/ad8ab1ac54914a43adf321c5effc78f5/artifacts
+end_time: 1754651804064
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ad8ab1ac54914a43adf321c5effc78f5
+run_name: glamorous-toad-590
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754651764035
+status: 3
+tags: []
+user_id: ACER

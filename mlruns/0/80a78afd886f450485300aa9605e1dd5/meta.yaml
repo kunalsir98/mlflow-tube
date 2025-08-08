@@ -1,0 +1,14 @@
+artifact_uri: file:///e:/MLFLOW%20STARTER/mlruns/0/80a78afd886f450485300aa9605e1dd5/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 80a78afd886f450485300aa9605e1dd5
+run_name: delicate-pig-163
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754651082667
+status: 1
+tags: []
+user_id: ACER
